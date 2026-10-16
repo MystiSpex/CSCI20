@@ -50,4 +50,8 @@ int print_board(){
     cout << endl;
 
     return 0;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> ce2f07b (midterm cpp portion)

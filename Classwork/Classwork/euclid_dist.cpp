@@ -38,12 +38,14 @@ using std::endl;
 int pythag(int a, int b);
 
 int main(){
-    cout << pythag(4321,1234) << endl;
+    cout << pythag(1,2,3,4) << endl;
 
     return 0;
 }
 
-int pythag(int a, int b){
+int pythag(int ax, int ay, int bx, int by){
+    int a = bx - ax;
+    int b = by - ay;
     int c = abs(sqrt((a*a)+(b*b)));
     return c;
 }
