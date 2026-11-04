@@ -30,5 +30,45 @@ class Pet {
     boundaries:
     - >2,147,483,647 grams
     - Names longer than 10 characters
-*/     
+*/  
+};   
+class Lizard {
+    public:
+        Lizard();
+        Lizard(int t, char c, Pet p);
+    private:
+        int tail_length;
+        char color;
+        Pet pet;
+
+};
+
+class BeardedDragon {
+    public:
+        BeardedDragon();
+        BeardedDragon(int b, char p, Lizard l);
+    private:
+        int beard_length;
+        int pouch_size;
+        Lizard lizard;
+};
+
+class Gecko {
+    public:
+        Gecko();
+        Gecko(int t, char c, Lizard l);
+    private:
+        int toe_length;
+        char color;
+        Lizard lizard;
+};
+
+class Chameleon {
+    public:
+        Chameleon();
+        Chameleon(int t, char c, Lizard l);
+    private:
+        int tongue_length;
+        char color;
+        Lizard lizard;
 };
